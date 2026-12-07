@@ -1,7 +1,7 @@
 # FraudShield — Project Status
 
-**Current Milestone:** Phase 6.5 — Portfolio & Engineering Quality Review  
-**Status:** `VERIFIED` (Phases 1–2 PostgreSQL-backed `93/93` tests passed; Alembic `0001`–`0005` `VERIFIED`; Phases 3–6 SQLite-isolated `69/69` backend tests + `18/18` Vitest + Vite build `VERIFIED`; Phase 6.5 documentation, genuine screenshots & security audit `VERIFIED`; GitHub Actions CI `IMPLEMENTED — VERIFICATION PENDING`)  
+**Current Milestone:** Phase 6.6 — GitHub Release & Portfolio Launch (`v1.0.0`)  
+**Status:** `VERIFIED` (GitHub repository `https://github.com/akifshixlarov/FraudShield` `public`; `gitleaks` 0 leaks; GitHub Actions CI run `47820009118` `Backend` & `Frontend` `success`; `v1.0.0` tag & release notes ready)  
 **Phase 7 Status:** Not Started (`NOT IMPLEMENTED`)
 
 ---
